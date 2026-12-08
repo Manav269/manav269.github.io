@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manav Mehta QA Portfolio</title>
+<meta name="claude:search" content="A one-page portfolio for a QA automation engineer, laid out like a transit map where every section is a station on one test route. It opens with a short scene where a cartoon bug walks along a metro line, says hello and gets caught, and a runaway bug then crawls around the page, fleeing the cursor until someone catches it. A test-run train follows the reader down the page, stations light up as they pass, cards glow and tilt under the cursor, and the hero has drifting metro lines and stations with hover details. Visitors check whether a skill is covered, read work history, focus areas in AI agent and accessibility testing, a sample bug ticket, send a hiring request with an uploaded job description and hunt for five hidden bugs. Also called a tester resume website or QA personal site.">
+<meta name="description" content="Manav Mehta, QA Automation Engineer in Mohali, India. 3+ years with Python (Playwright, PyTest), Java (Selenium WebDriver, TestNG), API testing with Postman and REST Assured, Jenkins, JIRA, AI agent and chatbot testing, and accessibility testing to WCAG 2.1. Open to remote roles, relocation anywhere in India and roles abroad with visa sponsorship; 30-day notice period.">
+<meta property="og:title" content="Manav Mehta, QA Automation Engineer">
+<meta property="og:description" content="Python and Java test automation, API testing, AI agent testing and WCAG 2.1 accessibility testing.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://manav269.github.io/">
+<meta property="og:image" content="https://manav269.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Manav Mehta, QA Automation Engineer: Python and Java test automation, API, AI agent and accessibility testing">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://manav269.github.io/">
+<meta name="theme-color" content="#0a5cff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e01f18'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23fff'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%230a5cff'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Manav Mehta","jobTitle":"QA Automation Engineer","email":"mailto:officialmanav2609@gmail.com","telephone":"+91 82950 42240","address":{"@type":"PostalAddress","addressLocality":"Mohali","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/manavm26"],"alumniOf":"Kurukshetra University","worksFor":"Pansophic Technologies","knowsAbout":["Test automation","Python","Playwright","PyTest","Java","Selenium WebDriver","TestNG","Maven","Cucumber BDD","API testing","Postman","REST Assured","Jenkins","Git","GitHub","JIRA","BrowserStack","SQL","Regression testing","Exploratory testing","Grey-box testing","Cross-browser testing","AI agent testing","Chatbot testing","Accessibility testing","WCAG 2.1","NVDA","JAWS","VoiceOver","axe","WAVE","Agile Scrum","STLC"]}</script>
+<style>
+/* VOICE occasion: a personal site that has to win recruiter calls; confident, tidy, playful in the details
+   IDEA a transit map of a test run: the whole page is one route and every section is a station
+   PICTURE the hero route map with a live test run and a defect loop; a train that rides the page's spine as you scroll
+   COLOUR white ground, metro blue main line, red defects, amber test run, green passed; night #0e1116
+   TYPE Figtree 800 for the name and headings, Figtree 400 to 700 for text
+   LAYOUT name and figures across the top over faint metro lines, the map full width beneath; sections hang off one thick line; phone: line hugs the edge, map turns vertical */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#0f1217,#eef1f5);--mute:light-dark(#566170,#9da7b5);--rule:light-dark(#e2e6eb,#262d37);--panel:light-dark(#f3f5f8,#161b23);--blue:light-dark(#0a5cff,#4d8bff);--band:light-dark(#0a5cff,#0b46c2);--red:light-dark(#e01f18,#ff5a4f);--amber:#ffb400;--green:light-dark(#00a05a,#2cc483);--ok:light-dark(#00703d,#3ad08f);--gut:max(5vw,16px);--g:72px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+::selection{background:var(--amber);color:#111}
+h1,h2,h3,h4{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;cursor:pointer;white-space:nowrap;transition:color .25s,border-color .25s,transform .15s}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost::after{background:var(--ink)}
+.btn:active{transform:scale(.96)}
+.btn:active::after{transform:scaleX(1)}
+.glow.act{background-image:radial-gradient(280px circle at var(--x,50%) var(--y,20%),color-mix(in srgb,var(--gc,var(--blue)) 14%,transparent),transparent 70%)}
+@media(hover:hover){.btn:hover::after{transform:scaleX(1)}.btn:hover{color:#fff;border-color:var(--blue)}.btn.ghost:hover{color:var(--bg);border-color:var(--ink)}.glow:hover{background-image:radial-gradient(280px circle at var(--x,50%) var(--y,50%),color-mix(in srgb,var(--gc,var(--blue)) 14%,transparent),transparent 70%)}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="bug" viewBox="0 0 24 24"><path d="M7.5 11 4 9M7 14.5H3M7.5 18 4 20.5M16.5 11 20 9M17 14.5h4M16.5 18l3.5 2.5M10.8 4.6 9 1.8M13.2 4.6 15 1.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="12" cy="6.6" r="2.7" fill="currentColor"/><ellipse cx="12" cy="14.6" rx="5.2" ry="6.6" fill="currentColor"/><path d="M12 9.2v11" stroke="var(--bg)" stroke-width="1.3"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.5 3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<style>
+.io{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background-color:var(--bg);background-image:radial-gradient(color-mix(in srgb,var(--ink) 12%,transparent) 1.1px,transparent 1.6px);background-size:22px 22px;transition:transform .75s cubic-bezier(.7,0,.2,1);cursor:pointer}
+.io:not(.play){animation:ioauto .4s 10s forwards}
+.io.leave{transform:translateY(-100%)}
+.io.gone{display:none}
+@keyframes ioauto{to{opacity:0;visibility:hidden}}
+.io-skip{position:absolute;top:16px;right:16px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:var(--bg);font-weight:700;cursor:pointer;transition:background .2s,color .2s}
+.io-skip:hover{background:var(--ink);color:var(--bg)}
+.io-stage{position:relative;width:min(720px,86vw);height:300px}
+.io-line{position:absolute;left:0;right:0;top:180px;height:10px;margin-top:-5px;border-radius:5px;background:var(--blue);transform:scaleX(0);transform-origin:left}
+.io-st{position:absolute;top:180px;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;background:var(--bg);border:7px solid var(--ink);opacity:0}
+.s1{left:0}.s2{left:100%}
+.io-bug{position:absolute;top:180px;left:50%;width:68px;height:68px;margin:-34px 0 0 -34px;transform:translateX(calc(-50vw - 70px)) rotate(90deg)}
+.io-bug svg,.rogue svg{display:block;width:100%;height:100%;overflow:visible}
+.io-ring{position:absolute;top:180px;left:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:8px solid var(--amber);background:var(--bg);display:grid;place-items:center;opacity:0;transform:scale(2.2)}
+.io-ring svg{width:46px;height:46px;color:var(--green);opacity:0;transform:scale(.4)}
+.io-say{position:absolute;left:50%;bottom:172px;width:max-content;max-width:min(440px,84vw);padding:14px 22px 16px;border-radius:20px;background:var(--ink);color:var(--bg);text-align:center;opacity:0;transform:translateX(-50%) scale(.6);transform-origin:50% 100%}
+.io-say::after{content:"";position:absolute;left:50%;bottom:-10px;margin-left:-11px;border:11px solid transparent;border-bottom:0;border-top-color:var(--ink)}
+.io-say b{display:block;font-size:clamp(24px,3.4vw,32px);letter-spacing:-.02em;line-height:1.15}
+.io-say span{display:block;font-size:17px;margin-top:4px;opacity:0}
+.io-msg{position:absolute;left:0;right:0;top:232px;height:1.6em;margin:0;text-align:center;font-weight:700;font-size:16px}
+.io-msg span{position:absolute;left:0;right:0;opacity:0}
+.io-msg .m3{color:var(--ok)}
+.io.play .io-line{animation:ioLine .6s cubic-bezier(.2,.7,.2,1) forwards}
+.io.play .io-st{animation:ioIn .3s .4s forwards}
+.io.play .io-bug{animation:ioWalk 1.1s .35s cubic-bezier(.3,.6,.35,1) forwards,ioTurn .3s 1.5s ease forwards,ioGone .3s 4.25s ease-in forwards}
+.io.play .io-bug .l1{animation:leg .14s .35s linear 8 alternate}
+.io.play .io-bug .l2{animation:leg .14s .35s linear 8 alternate-reverse}
+.io.play .io-say{animation:ioPop .4s 1.65s cubic-bezier(.3,1.5,.5,1) forwards,ioOut .35s 4.4s forwards}
+.io.play .io-say span{animation:ioIn .35s 2.2s forwards}
+.io.play .io-ring{animation:ioRing .35s 4.1s cubic-bezier(.3,1.4,.5,1) forwards,ioRingG .3s 4.5s forwards}
+.io.play .io-ring svg{animation:ioTick .35s 4.55s cubic-bezier(.3,1.5,.5,1) forwards}
+.io.play .m1{animation:ioMsg 1.45s .2s}
+.io.play .m2{animation:ioMsg 2.3s 1.75s}
+.io.play .m3{animation:ioIn .3s 4.65s forwards}
+@keyframes ioLine{to{transform:scaleX(1)}}
+@keyframes ioIn{to{opacity:1}}
+@keyframes ioOut{to{opacity:0}}
+@keyframes ioWalk{from{transform:translateX(calc(-50vw - 70px)) rotate(90deg)}to{transform:translateX(0) rotate(90deg)}}
+@keyframes ioTurn{from{transform:rotate(90deg)}to{transform:rotate(0deg)}}
+@keyframes ioGone{from{transform:rotate(0deg);opacity:1}to{transform:rotate(0deg) scale(0);opacity:0}}
+@keyframes ioPop{to{opacity:1;transform:translateX(-50%) scale(1)}}
+@keyframes ioRing{to{opacity:1;transform:scale(1)}}
+@keyframes ioRingG{to{border-color:var(--green);background-color:color-mix(in srgb,var(--green) 16%,var(--bg))}}
+@keyframes ioTick{to{opacity:1;transform:scale(1)}}
+@keyframes ioMsg{0%{opacity:0;transform:translateY(6px)}15%,85%{opacity:1;transform:none}100%{opacity:0}}
+html.io-on .intro>*,html.io-on .facts{animation-play-state:paused}
+.l1,.l2{transform-box:view-box}
+@keyframes leg{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+.rogue{position:fixed;left:0;top:0;z-index:20;width:36px;height:36px;margin:-18px 0 0 -18px;padding:0;border:0;border-radius:50%;background:none;cursor:crosshair;touch-action:manipulation}
+.rogue.walk .l1{animation:leg .13s linear infinite alternate}
+.rogue.walk .l2{animation:leg .13s linear infinite alternate-reverse}
+.fp{position:fixed;left:0;top:0;z-index:19;width:4px;height:4px;margin:-2px;border-radius:50%;background:var(--mute);pointer-events:none;opacity:0}
+@media(max-width:600px){.rogue{width:30px;height:30px;margin:-15px 0 0 -15px}.io-say span{font-size:16px}}
+</style>
+<div class="io" id="io" aria-label="Intro: a bug says hello, then gets caught">
+<button class="io-skip" type="button">Skip intro</button>
+<div class="io-stage">
+<div class="io-say"><b>Hello, I'm a bug.</b><span>Manav found me before your users did.</span></div>
+<div class="io-line"></div>
+<span class="io-st s1"></span><span class="io-st s2"></span>
+<div class="io-bug" id="iob"></div>
+<div class="io-ring"><svg aria-hidden="true"><use href="#tick"/></svg></div>
+<p class="io-msg"><span class="m1">Running the regression suite</span><span class="m2">1 bug found</span><span class="m3">Logged, fixed and retested. Welcome in.</span></p>
+</div>
+</div>
+<script>try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStorage.getItem('mm-intro'))document.getElementById('io').classList.add('gone');else{document.documentElement.classList.add('io-on');setTimeout(function(){document.documentElement.classList.remove('io-on')},9000)}}catch(e){}</script>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);transition:box-shadow .3s}
+.top.scrolled{box-shadow:0 10px 28px -18px rgb(0 0 0/.45)}
+.top::after{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:calc(var(--p,0) * 100%);background:var(--blue);border-radius:0 2px 2px 0}
+.tin{max-width:calc(1240px + 2 * var(--gut));margin:0 auto;padding:8px var(--gut);display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none;min-height:44px;white-space:nowrap}
+.mark{width:30px;height:30px;border-radius:50%;background:var(--bg);border:7px solid var(--blue);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--red);transition:transform .35s cubic-bezier(.3,1.6,.5,1),border-color .3s}
+.brand:hover .mark{transform:scale(1.15);border-color:var(--green)}
+.links{display:flex;gap:2px;margin:0;padding:0;list-style:none;overflow-x:auto;scrollbar-width:none}
+.links li{flex:none}
+.links a{position:relative;display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;color:var(--mute);transition:color .2s}
+.links a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:4px;border-radius:2px;background:var(--lc,var(--blue));transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.links a:hover,.links a.on{color:var(--ink)}
+.links a:hover::after,.links a.on::after{transform:scaleX(1)}
+.tr{margin-left:auto;display:flex;align-items:center;gap:12px}
+.bc{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute);white-space:nowrap}
+.bc svg{width:18px;height:18px;color:var(--red)}
+.bc b{color:var(--ink)}
+.bc.bump svg{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.6) rotate(-20deg)}}
+.btn.sm{min-height:44px;padding:0 16px;font-size:15px}
+@media(max-width:960px){.links{order:3;width:100%;margin-top:-4px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}}
+@media(max-width:460px){.bc .t{display:none}.tin{gap:6px 10px}.brand{font-size:17px;gap:8px}.mark{width:26px;height:26px;border-width:6px}.btn.sm{padding:0 13px}.tr{gap:8px}}
+</style>
+<nav class="top" aria-label="Main">
+<div class="tin">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>Manav Mehta</a>
+<ul class="links">
+<li><a href="#about" style="--lc:var(--blue)">About</a></li>
+<li><a href="#skills" style="--lc:var(--green)">Skills</a></li>
+<li><a href="#experience" style="--lc:var(--amber)">Experience</a></li>
+<li><a href="#focus" style="--lc:var(--blue)">Focus areas</a></li>
+<li><a href="#bug-report" style="--lc:var(--red)">Bug report</a></li>
+<li><a href="#contact" style="--lc:var(--ink)">Contact</a></li>
+</ul>
+<div class="tr">
+<span class="bc" id="bc" title="Hidden bugs you have found on this page"><svg aria-hidden="true"><use href="#bug"/></svg><span><b id="bcn">0</b>/5<span class="t"> bugs found</span></span></span>
+<a class="btn sm" href="#contact">Hire me</a>
+</div>
+</div>
+</nav>
+
+<style>
+.hero{position:relative;isolation:isolate;padding:clamp(28px,5vw,64px) var(--gut) clamp(22px,3vw,36px);border-bottom:1px solid var(--rule);overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(460px circle at var(--mx,70%) var(--my,10%),color-mix(in srgb,var(--blue) 11%,transparent),transparent 70%);opacity:0;transition:opacity .4s}
+.hero:hover::after,.hero.lit::after{opacity:1}
+.hbg{position:absolute;z-index:-2;top:0;right:0;width:min(74%,1100px);height:54%;opacity:.24;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 75% 85% at 72% 22%,#000 30%,transparent 74%);mask-image:radial-gradient(ellipse 75% 85% at 72% 22%,#000 30%,transparent 74%)}
+.hbg svg{width:100%;height:100%;display:block}
+.hbg path{fill:none;stroke-width:5;stroke-linejoin:round}
+.hbg .hs{fill:var(--bg);stroke:var(--ink);stroke-width:3}
+.hin{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-areas:"i f" "m m";gap:30px 64px;align-items:end}
+.intro{grid-area:i}
+.intro>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.intro>:nth-child(2){animation-delay:.08s}
+.intro>:nth-child(3){animation-delay:.16s}
+.intro>:nth-child(4){animation-delay:.24s}
+.intro>:nth-child(5){animation-delay:.32s}
+.pref{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
+.pref li{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border-radius:999px;background:var(--panel);border:1px solid var(--rule);font-size:14px;font-weight:600;white-space:nowrap;transition:border-color .2s,transform .2s}
+.pref li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--pc,var(--blue))}
+.pref li:hover,.pref li:active{border-color:var(--pc,var(--ink));transform:translateY(-2px)}
+@media(max-width:460px){.pref{gap:6px}.pref li{font-size:13px;padding:5px 11px;gap:7px}}
+.hero h1{font-size:clamp(52px,8.4vw,108px);letter-spacing:-.04em;line-height:.92;transition:letter-spacing .4s}
+.hero h1:hover{letter-spacing:-.02em}
+.sum{font-size:clamp(18px,1.55vw,21px);max-width:33em;margin:18px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
+.avail{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin:20px 0 0}
+.avail i{width:11px;height:11px;border-radius:50%;background:var(--green);animation:ping 2.2s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--green) 55%,transparent)}80%,100%{box-shadow:0 0 0 10px transparent}}
+.facts{grid-area:f;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;border-top:4px solid var(--ink);animation:rise .8s .3s cubic-bezier(.2,.7,.2,1) both}
+.facts div{position:relative;display:flex;flex-direction:column-reverse;padding:16px 0 14px;border-bottom:1px solid var(--rule)}
+.facts div::after{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.facts div:hover::after,.facts div.act::after{transform:scaleX(1)}
+.facts div:nth-child(odd){padding-right:16px}
+.facts dd{margin:0;font-size:clamp(32px,3.6vw,46px);font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums;transition:color .25s,transform .25s;transform-origin:left bottom}
+.facts div:hover dd,.facts div.act dd{color:var(--blue);transform:scale(1.04)}
+.facts dt{font-size:14px;color:var(--mute);margin-top:6px}
+.map{grid-area:m;margin:0}
+#route{position:relative;height:290px}
+#route svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.mp{fill:none;stroke:var(--blue);stroke-width:10;stroke-linejoin:round;stroke-linecap:round}
+.lp{fill:none;stroke:var(--red);stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+.stn{cursor:pointer;outline:none}
+.stn .h{fill:transparent}
+.stn .v{transform-box:fill-box;transform-origin:center;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.stn .c{fill:var(--bg);stroke:var(--ink);stroke-width:4;transition:fill .3s,stroke .2s}
+.stn .t{fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.stn.on .c{fill:var(--green)}
+.stn.on .t{opacity:1}
+.stn:hover .v,.stn:focus-visible .v{transform:scale(1.45)}
+.stn:focus-visible .c{stroke:var(--blue)}
+#route .stn:hover text,#route .stn:focus-visible text{fill:var(--blue)}
+.ls{fill:var(--bg);stroke:var(--red);stroke-width:3.5;transition:fill .3s}
+.ls.on{fill:var(--red)}
+#route text{font-size:14px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round;transition:fill .2s}
+#route .lt{fill:var(--red);font-size:13px}
+.tk{fill:var(--amber);stroke:var(--ink);stroke-width:2.5}
+.rd{fill:var(--red);stroke:var(--bg);stroke-width:2.5}
+.tip{position:absolute;z-index:3;width:max-content;max-width:240px;padding:10px 13px;border-radius:12px;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.4;pointer-events:none;opacity:0;transform:translate(-50%,calc(-100% - 2px)) scale(.94);transform-origin:50% 100%;transition:opacity .15s,transform .2s}
+.tip.show{opacity:1;transform:translate(-50%,calc(-100% - 10px)) scale(1)}
+.tip b{display:block;font-size:15px;margin-bottom:2px}
+.cap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:10px;font-size:15px}
+#rs{font-weight:700;flex:1 1 320px;margin:0;min-height:3.2em}
+.again{min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--ink);background:transparent;font-weight:700;cursor:pointer;transition:background .2s,color .2s}
+.again:hover{background:var(--ink);color:var(--bg)}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--mute);font-size:14px;list-style:none;margin:0;padding:0}
+.key li{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.key b{display:inline-block;width:22px;height:6px;border-radius:3px}
+.key .dt{width:12px;height:12px;border-radius:50%;background:var(--amber);border:2px solid var(--ink)}
+.hunt{display:flex;align-items:center;flex-wrap:wrap;margin:6px 0 0;font-size:15px;color:var(--mute)}
+.bug{display:inline-grid;place-items:center;width:44px;height:44px;margin:-10px -4px -10px 2px;padding:0;vertical-align:middle;border:0;border-radius:50%;background:none;color:var(--mute);opacity:.55;cursor:crosshair}
+.bug svg{width:18px;height:18px;transform:rotate(var(--r,24deg));transition:transform .2s;animation:twitch 7s ease-in-out infinite}
+@keyframes twitch{0%,86%,100%{transform:rotate(var(--r,24deg))}89%{transform:rotate(calc(var(--r,24deg) - 20deg)) scale(1.15)}92%{transform:rotate(calc(var(--r,24deg) + 20deg)) scale(1.15)}95%{transform:rotate(calc(var(--r,24deg) - 10deg))}}
+.bug:hover{opacity:1;color:var(--red)}
+.bug:hover svg{animation:wig .35s ease-in-out infinite alternate}
+@keyframes wig{from{transform:rotate(calc(var(--r,24deg) - 14deg)) scale(1.25)}to{transform:rotate(calc(var(--r,24deg) + 14deg)) scale(1.25)}}
+.bug.got{opacity:1;color:var(--green);cursor:default}
+.bug.got svg{transform:none;animation:none}
+.pt{position:fixed;z-index:110;width:7px;height:7px;margin:-3.5px;border-radius:50%;pointer-events:none;animation:pt .65s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes pt{to{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@media(max-width:820px){.hin{grid-template-columns:minmax(0,1fr);grid-template-areas:"i" "f" "m";gap:24px}.hbg{width:100%;height:42%;opacity:.18}}
+#route .nar text{font-size:13px}
+.nar .mp{stroke-width:8}
+.nar .lp{stroke-width:6}
+.nar .stn .c{stroke-width:3}
+@media(max-width:700px){#route{height:214px}}
+</style>
+<header class="hero spot" id="top">
+<div class="hbg" aria-hidden="true">
+<svg id="hbg" viewBox="0 0 900 560" preserveAspectRatio="xMidYMid slice">
+<path id="bl1" d="M-40 130H330L450 250H940" stroke="var(--blue)"/>
+<path id="bl2" d="M150 -40V170L290 310V600" stroke="var(--red)"/>
+<path id="bl3" d="M-40 440H230L400 270H580L720 130H940" stroke="var(--amber)"/>
+<path id="bl4" d="M640 -40V210L790 360V600" stroke="var(--green)"/>
+<circle class="hs" cx="150" cy="130" r="10"/><circle class="hs" cx="290" cy="380" r="10"/><circle class="hs" cx="600" cy="250" r="10"/><circle class="hs" cx="680" cy="250" r="10"/><circle class="hs" cx="640" cy="210" r="8"/>
+<circle r="8" fill="var(--blue)"><animateMotion dur="12s" repeatCount="indefinite"><mpath href="#bl1"/></animateMotion></circle>
+<circle r="8" fill="var(--red)"><animateMotion dur="9s" begin="-3s" repeatCount="indefinite"><mpath href="#bl2"/></animateMotion></circle>
+<circle r="8" fill="var(--amber)"><animateMotion dur="15s" begin="-6s" repeatCount="indefinite"><mpath href="#bl3"/></animateMotion></circle>
+<circle r="8" fill="var(--green)"><animateMotion dur="10s" begin="-2s" repeatCount="indefinite"><mpath href="#bl4"/></animateMotion></circle>
+</svg>
+</div>
+<div class="hin">
+<div class="intro">
+<h1>Manav Mehta</h1>
+<p class="sum">QA automation engineer. I build test suites for web and API products in Python with Playwright and PyTest, and in Java with Selenium WebDriver and TestNG. I also test AI agents and chatbots, and check accessibility against WCAG 2.1.</p>
+<p class="avail"><i aria-hidden="true"></i>Open to QA automation engineer roles</p>
+<ul class="pref" aria-label="Work preferences">
+<li style="--pc:var(--blue)">Relocate anywhere in India</li>
+<li style="--pc:var(--green)">Remote</li>
+<li style="--pc:var(--amber)">Roles abroad (visa sponsorship)</li>
+<li style="--pc:var(--ink)">30-day notice</li>
+</ul>
+<div class="cta">
+<a class="btn" href="#contact">Hire me</a>
+<a class="btn ghost" href="#experience">See my experience</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/manavm26">LinkedIn</a>
+</div>
+</div>
+<dl class="facts">
+<div><dt>Years in QA</dt><dd>3+</dd></div>
+<div><dt>Automated regression cases</dt><dd>200+</dd></div>
+<div><dt>Defects logged in JIRA</dt><dd>160+</dd></div>
+<div><dt>Less manual regression effort</dt><dd>40–50%</dd></div>
+</dl>
+<figure class="map">
+<div id="route"></div>
+<figcaption class="cap">
+<p id="rs">Starting the run</p>
+<button class="again" id="rr" type="button">Run the suite again</button>
+<ul class="key">
+<li><b style="background:var(--blue)"></b>Test route</li>
+<li><b style="background:var(--red)"></b>Defect loop</li>
+<li><span class="dt"></span>Test run</li>
+<li>Hover or tap a station for details</li>
+</ul>
+</figcaption>
+<p class="hunt">Five bugs are hiding on this page. Click one to log it.<button class="bug" type="button" aria-label="Hidden bug" data-note="Severity: cosmetic. It was sitting under the route map." style="--r:-30deg"><svg aria-hidden="true"><use href="#bug"/></svg></button></p>
+</figure>
+</div>
+</header>
+
+<style>
+main{position:relative}
+.train{position:absolute;left:0;top:0;z-index:4;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;background:var(--amber);border:4px solid var(--ink);pointer-events:none;transition:transform .14s linear;animation:glowp 1.8s ease-in-out infinite}
+@keyframes glowp{50%{box-shadow:0 0 0 9px color-mix(in srgb,var(--amber) 30%,transparent)}}
+.stop{position:relative;padding:clamp(48px,7vw,96px) var(--gut)}
+.stop::before{content:"";position:absolute;top:0;bottom:0;left:calc(max(var(--gut),(100% - 1240px) / 2) + var(--g) / 2 - 5px);width:10px;background:var(--c)}
+.first::before{top:calc(clamp(48px,7vw,96px) + 14px)}
+.alt{background-color:var(--panel);background-image:radial-gradient(color-mix(in srgb,var(--ink) 13%,transparent) 1.1px,transparent 1.6px);background-size:22px 22px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--g);position:relative}
+.sh{position:relative;font-size:clamp(30px,4.2vw,50px);max-width:22ch;margin-bottom:clamp(22px,3vw,38px)}
+.sh::before{content:"";position:absolute;left:calc(var(--g) / -2 - 16px);top:calc(.5em - 16px);width:32px;height:32px;border-radius:50%;background:var(--bg);border:7px solid var(--ink);transition:background .35s,transform .35s cubic-bezier(.3,1.6,.5,1)}
+.sh.passed::before{background:var(--green);transform:scale(1.08)}
+.lede{display:flex;flex-wrap:wrap;align-items:center;max-width:66ch;margin:calc(clamp(22px,3vw,38px) * -.5) 0 26px;color:var(--mute);font-size:17px}
+.ab{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.abt>p{font-size:18px;margin:0 0 14px;max-width:62ch}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 30px;list-style:none;margin:28px 0 0;padding:0}
+.how li{padding:4px 0 4px 16px;border-left:4px solid var(--rule);transition:border-color .25s,transform .25s}
+.how li:hover,.how li.act{border-left-color:var(--blue);transform:translateX(4px)}
+.how h3{font-size:19px;margin-bottom:4px;transition:color .25s}
+.how li:hover h3,.how li.act h3{color:var(--blue)}
+.how p{margin:0;font-size:15px;color:var(--mute)}
+.qf{margin:0;background-color:var(--panel);border-radius:16px;padding:6px 22px;border:1px solid transparent;transition:border-color .25s}
+.qf:hover,.qf.act{border-color:var(--blue)}
+.qf div{padding:13px 0;border-bottom:1px solid var(--rule);transition:transform .2s}
+.qf div:hover{transform:translateX(6px)}
+.qf div:last-child{border-bottom:0}
+.qf dt{font-size:14px;color:var(--mute)}
+.qf dd{margin:0;font-weight:700;font-size:17px}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){:root{--g:42px}.stop::before{width:6px;left:calc(max(var(--gut),(100% - 1240px) / 2) + var(--g) / 2 - 3px)}.sh::before{width:24px;height:24px;border-width:6px;left:calc(var(--g) / -2 - 12px);top:calc(.5em - 12px)}.how{grid-template-columns:minmax(0,1fr)}.train{width:18px;height:18px;margin:-9px 0 0 -9px;border-width:3px}}
+</style>
+<main>
+<div class="train" id="train" aria-hidden="true"></div>
+<section class="stop first" id="about" style="--c:var(--blue)">
+<div class="wrap">
+<h2 class="sh">I test like a user and debug like a developer</h2>
+<div class="ab">
+<div class="abt">
+<p>I'm a QA automation engineer working on web, API and AI products. I write automation in two stacks, Python with Playwright and PyTest and Java with Selenium WebDriver and TestNG, run it through Jenkins, and manage defects in JIRA.</p>
+<p>I'm a grey-box tester: when something breaks, I go to the logs to find out why. I work closely with developers, product and UX in Agile/Scrum teams, and accessibility testing against WCAG 2.1 is one of my strengths.<button class="bug" type="button" aria-label="Hidden bug" data-note="Severity: minor. It was hiding in my intro." style="--r:40deg"><svg aria-hidden="true"><use href="#bug"/></svg></button></p>
+<ul class="how">
+<li><h3>Debug through the logs</h3><p>Log files and conversational traces show why something failed, not just that it failed.</p></li>
+<li><h3>Reports that get fixed</h3><p>Clear, reproducible JIRA defects with actual versus expected evidence.</p></li>
+<li><h3>Accessible by default</h3><p>Keyboard, screen reader and tool checks against WCAG 2.1 are part of my release testing.</p></li>
+<li><h3>In early</h3><p>I join requirement and design reviews to flag testability and accessibility issues before code is written.</p></li>
+</ul>
+</div>
+<dl class="qf glow">
+<div><dt>Based in</dt><dd>Mohali, India</dd></div>
+<div><dt>Open to</dt><dd>Relocation anywhere in India, remote, and roles abroad with visa sponsorship</dd></div>
+<div><dt>Notice period</dt><dd>30 days</dd></div>
+<div><dt>Current role</dt><dd>Software Test Engineer, Pansophic Technologies</dd></div>
+<div><dt>Automation stacks</dt><dd>Python and Java</dd></div>
+<div><dt>Products tested</dt><dd>AI agents, chatbots and web apps</dd></div>
+<div><dt>Ways of working</dt><dd>Agile/Scrum with developers, product and UX</dd></div>
+</dl>
+</div>
+</div>
+</section>
+
+<style>
+.chk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:26px}
+.sf label{display:block;font-weight:800;font-size:19px;margin-bottom:8px}
+.sr{display:flex;gap:8px;flex-wrap:wrap}
+.sr input{flex:1 1 200px;min-height:48px;padding:0 14px;font-size:16px;border:2px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:12px;background:var(--bg);transition:border-color .2s,box-shadow .2s}
+.sr input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 22%,transparent)}
+.pre{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:14px;color:var(--mute)}
+.pre button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);cursor:pointer;font-size:14px;font-weight:600;color:var(--ink);transition:background .2s,border-color .2s,transform .2s}
+.pre button:hover{border-color:var(--green);background:color-mix(in srgb,var(--green) 14%,var(--bg));transform:translateY(-2px)}
+.out{background-color:var(--bg);border:1px solid var(--rule);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:10px;transition:border-color .3s,box-shadow .3s}
+.out.pass{border-color:var(--green);box-shadow:inset 6px 0 0 var(--green)}
+.out.fail{border-color:var(--red);box-shadow:inset 6px 0 0 var(--red)}
+.out.flash{animation:flash .45s}
+@keyframes flash{30%{transform:scale(1.015)}}
+.out code{font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere;color:var(--mute)}
+#sv{margin:0;font-weight:700;font-size:17px;display:flex;gap:10px;align-items:flex-start}
+#sv::before{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:14px;color:#fff;margin-top:1px}
+.pass #sv{color:var(--ok)}
+.pass #sv::before{content:"✓";background:var(--ok)}
+.fail #sv{color:var(--red)}
+.fail #sv::before{content:"✕";background:var(--red)}
+.lg{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;margin:0 0 14px;font-size:15px;color:var(--mute)}
+.lg b{color:var(--ink)}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sp{--gc:var(--green);background-color:var(--bg);border:1px solid var(--rule);border-radius:16px;padding:18px 18px 20px;transition:border-color .25s,transform .25s,box-shadow .25s}
+.sp:hover,.sp.act{border-color:var(--green);transform:translateY(-4px);box-shadow:0 18px 30px -22px color-mix(in srgb,var(--green) 70%,transparent)}
+.sp h3{font-size:19px;letter-spacing:-.01em}
+.sp p{margin:4px 0 12px;font-size:14px;color:var(--mute)}
+.sp ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.sk{display:inline-flex;align-items:center;padding:4px 11px;border:1px solid var(--rule);border-radius:999px;font-size:14px;font-weight:500;line-height:1.4;background:var(--bg);cursor:default;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.sk::before{content:"";width:0;height:8px;border-radius:50%;background:var(--green);transition:width .2s,margin .2s}
+.sk:hover,.sk:active{border-color:var(--green);transform:translateY(-2px)}
+.sk:hover::before,.sk:active::before,.sk.hit::before{width:8px;margin-right:7px}
+.sk.hit{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:1000px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.chk,.sg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="stop alt" id="skills" style="--c:var(--green)">
+<div class="wrap">
+<h2 class="sh">Python and Java automation, API and accessibility testing</h2>
+<div class="chk">
+<form class="sf" id="sf" novalidate>
+<label for="sq">Check a skill</label>
+<div class="sr"><input id="sq" type="text" placeholder="Try PyTest, REST Assured or WCAG" autocomplete="off"><button class="btn" type="submit">Run check</button></div>
+<div class="pre"><span>Quick checks:</span><button type="button" data-q="Playwright">Playwright</button><button type="button" data-q="Selenium">Selenium</button><button type="button" data-q="REST Assured">REST Assured</button><button type="button" data-q="Jenkins">Jenkins</button><button type="button" data-q="WCAG">WCAG</button></div>
+</form>
+<div class="out" id="so" aria-live="polite"><code id="sc">expect(manav.skills).toContain("Playwright")</code><p id="sv">Run a check to see where a skill sits.</p></div>
+</div>
+<p class="lg"><b id="skn"></b> in 9 groups. Click a quick check or type any tool a job post asks for.<button class="bug" type="button" aria-label="Hidden bug" data-note="Severity: minor. It was tucked under the skill check." style="--r:-60deg"><svg aria-hidden="true"><use href="#bug"/></svg></button></p>
+<div class="sg">
+<article class="sp glow"><h3>UI automation</h3><p>Suites I build and maintain</p><ul><li class="sk">Playwright (Python)</li><li class="sk">Selenium WebDriver (Java)</li><li class="sk">Cucumber (BDD)</li></ul></article>
+<article class="sp glow"><h3>Frameworks</h3><p>Structure, runners and builds</p><ul><li class="sk">PyTest</li><li class="sk">TestNG</li><li class="sk">Maven</li></ul></article>
+<article class="sp glow"><h3>Programming</h3><p>Languages for tests and test data</p><ul><li class="sk">Python</li><li class="sk">Java</li><li class="sk">SQL</li><li class="sk">JavaScript (working knowledge)</li></ul></article>
+<article class="sp glow"><h3>API testing</h3><p>Responses, data flows and contracts</p><ul><li class="sk">Postman</li><li class="sk">REST Assured</li><li class="sk">API automation</li><li class="sk">JSON response validation</li></ul></article>
+<article class="sp glow"><h3>CI/CD and tools</h3><p>Running, tracking and cross-device checks</p><ul><li class="sk">Jenkins</li><li class="sk">Git</li><li class="sk">GitHub</li><li class="sk">JIRA</li><li class="sk">BrowserStack</li></ul></article>
+<article class="sp glow"><h3>AI and chatbot testing</h3><p>Grey-box testing of conversational products</p><ul><li class="sk">AI agent testing</li><li class="sk">Chatbot testing</li><li class="sk">Conversational trace debugging</li><li class="sk">Log analysis</li></ul></article>
+<article class="sp glow"><h3>Testing types</h3><p>What I cover on every release</p><ul><li class="sk">Functional</li><li class="sk">Regression</li><li class="sk">Smoke</li><li class="sk">Sanity</li><li class="sk">Integration</li><li class="sk">End-to-end</li><li class="sk">Exploratory</li><li class="sk">Grey-box</li><li class="sk">Cross-browser</li><li class="sk">Cross-platform (web and mobile)</li><li class="sk">Responsive</li></ul></article>
+<article class="sp glow"><h3>QA process</h3><p>From requirements to closed defects</p><ul><li class="sk">SDLC</li><li class="sk">STLC</li><li class="sk">Agile/Scrum</li><li class="sk">Test planning</li><li class="sk">Test design</li><li class="sk">Test data</li><li class="sk">Bug life cycle</li><li class="sk">Defect management</li></ul></article>
+<article class="sp glow"><h3>Accessibility</h3><p>Manual and tool-based, to WCAG 2.1</p><ul><li class="sk">WCAG 2.1</li><li class="sk">NVDA</li><li class="sk">JAWS</li><li class="sk">VoiceOver</li><li class="sk">axe</li><li class="sk">WAVE</li><li class="sk">Keyboard navigation</li></ul></article>
+</div>
+</div>
+</section>
+
+<style>
+.ex{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.roles{list-style:none;margin:0;padding:0;display:grid;gap:44px}
+.role{position:relative}
+.role::before{content:"";position:absolute;left:calc(var(--g) / -2 - 11px);top:4px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:5px solid var(--ink);transition:background .25s,transform .3s cubic-bezier(.3,1.6,.5,1)}
+@media(hover:hover) and (min-width:601px){.roles{gap:20px}.role{padding:18px 20px;margin:0 -20px;border-radius:18px;transition:background .25s}.role::before{left:calc(20px - var(--g) / 2 - 11px);top:22px}.role:hover{background:color-mix(in srgb,var(--amber) 10%,var(--bg))}.role:hover::before{background:var(--amber);transform:scale(1.25)}}
+.rh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
+.rh h3{font-size:clamp(21px,2vw,25px)}
+.when{font-weight:600;color:var(--mute);white-space:nowrap;font-size:15px}
+.co{margin:4px 0 2px;font-weight:700;font-size:17px}
+.pj{margin:0 0 12px;color:var(--mute);font-size:15px}
+.rb{margin:0 0 14px;padding-left:20px;max-width:70ch}
+.rb li{margin-bottom:7px}
+.rb li::marker{color:var(--amber)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.tags li{font-size:13px;font-weight:600;padding:3px 10px;border-radius:6px;background:var(--panel);transition:background .2s,color .2s}
+.tags li:hover{background:var(--ink);color:var(--bg)}
+.certs{--gc:var(--amber);background-color:var(--panel);border-radius:16px;padding:22px;border:1px solid transparent;transition:border-color .25s}
+.certs:hover,.certs.act{border-color:var(--amber)}
+.certs h3{font-size:19px;margin-bottom:10px}
+.certs ul{margin:0 0 24px;padding-left:18px}
+.certs ul:last-child{margin-bottom:0}
+.certs li{margin-bottom:8px}
+.certs li::marker{color:var(--amber)}
+.certs span{display:block;color:var(--mute);font-size:15px}
+@media(max-width:860px){.ex{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.role::before{left:calc(var(--g) / -2 - 9px);width:18px;height:18px;border-width:4px}}
+.role.act::before{background:var(--amber);transform:scale(1.25)}
+</style>
+<section class="stop" id="experience" style="--c:var(--amber)">
+<div class="wrap">
+<h2 class="sh">From Selenium regression suites to testing AI agents</h2>
+<div class="ex">
+<ol class="roles">
+<li class="role">
+<div class="rh"><h3>Software Test Engineer</h3><span class="when">Feb 2026 to present</span></div>
+<p class="co">Pansophic Technologies</p>
+<p class="pj">Projects: Allyra.ai, Sally (Chatbot), Tulah</p>
+<ul class="rb">
+<li>Build and maintain Playwright (Python) automation suites with PyTest for web regression, speeding up the QA cycle.</li>
+<li>Validate API responses and data flows to confirm that inputs trigger the correct behaviour across chatbot interfaces.</li>
+<li>Apply grey-box testing to AI agents (Sales Mate, Hire Hub, Mail Desk), using log files and conversational traces to debug ambiguous queries, edge cases and AI memory issues.</li>
+<li>Work with developers and product in requirement reviews, test planning and sprint activities to build test suites that mirror real customer usage.</li>
+<li>Log clear, reproducible defects in JIRA with actual versus expected evidence, so issues get resolved faster.</li>
+<li>Test web and mobile layouts with accessibility in mind for a consistent, inclusive experience.</li>
+</ul>
+<ul class="tags"><li>Playwright</li><li>Python</li><li>PyTest</li><li>API testing</li><li>Grey-box testing</li><li>JIRA</li></ul>
+</li>
+<li class="role">
+<div class="rh"><h3>Software Test Engineer</h3><span class="when">Nov 2023 to Feb 2026</span></div>
+<p class="co">HyTech Professionals Pvt. Ltd.</p>
+<p class="pj">Projects: Home Connections, Street Link</p>
+<ul class="rb">
+<li>Designed and maintained 200+ automated regression test cases with Selenium WebDriver, Java, TestNG and Maven, cutting manual regression effort by 40–50%.</li>
+<li>Automated 50+ critical user workflows, handling dynamic elements, date pickers, dropdowns and multi-page form submissions.</li>
+<li>Executed 200+ functional, regression, smoke and accessibility test cases per release, validating against WCAG 2.1 with NVDA, JAWS, VoiceOver, axe and WAVE.</li>
+<li>Identified, logged and tracked 160+ defects in JIRA, covering UI inconsistencies, accessibility failures and cross-environment risks.</li>
+<li>Ran cross-browser (Chrome, Firefox, Edge) and cross-device responsive testing to improve application stability.</li>
+<li>Partnered with developers in feature design reviews to flag testability and accessibility issues early.</li>
+</ul>
+<ul class="tags"><li>Selenium WebDriver</li><li>Java</li><li>TestNG</li><li>Maven</li><li>WCAG 2.1</li><li>JIRA</li></ul>
+</li>
+</ol>
+<aside class="certs glow">
+<h3>Education</h3>
+<ul>
+<li>Bachelor of Technology in Information Technology<span>Kurukshetra University, graduated May 2023</span></li>
+</ul>
+<h3>Certifications</h3>
+<ul>
+<li>Playwright with Python Automation Testing</li>
+<li>Selenium WebDriver Automation Course</li>
+</ul>
+<h3>What I bring to a team</h3>
+<ul>
+<li>Defect reports developers can act on straight away</li>
+<li>Testability and accessibility input in design reviews</li>
+<li>Debugging with logs, not guesswork</li>
+<li>Close work with developers, product and UX</li>
+</ul>
+</aside>
+</div>
+</div>
+</section>
+
+<style>
+.fa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fc{--gc:var(--blue);background-color:var(--bg);border:1px solid var(--rule);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease-out,border-color .25s,box-shadow .25s;will-change:transform}
+.fc:hover,.fc.act{border-color:var(--blue);box-shadow:0 22px 40px -26px color-mix(in srgb,var(--blue) 75%,transparent)}
+.fh{padding:20px 20px 14px;border-bottom:1px solid var(--rule)}
+.fh h3{font-size:22px}
+.fh p{margin:6px 0 0;font-size:15px;color:var(--mute)}
+.fl{list-style:none;margin:0;padding:6px 20px 12px;flex:1}
+.fl li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--rule);font-size:15px;transition:transform .2s,color .2s}
+.fl li:last-child{border-bottom:0}
+.fl svg{flex:none;width:20px;height:20px;color:var(--green);margin-top:1px;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.fl li:hover,.fl li:active{transform:translateX(6px)}
+.fl li:hover svg{transform:scale(1.25) rotate(-10deg)}
+.ff{padding:12px 20px;background:var(--panel);border-top:1px solid var(--rule);font-size:14px;font-weight:600;transition:background .25s,color .25s}
+.fc:hover .ff,.fc.act .ff{background:var(--blue);color:#fff}
+@media(max-width:1000px){.fa{grid-template-columns:minmax(0,1fr)}.fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));column-gap:24px}}
+</style>
+<section class="stop alt" id="focus" style="--c:var(--blue)">
+<div class="wrap">
+<h2 class="sh">Three areas where I go deeper</h2>
+<p class="lede">The checklists I work through on real projects.<button class="bug" type="button" aria-label="Hidden bug" data-note="Severity: major. It got into the focus areas." style="--r:110deg"><svg aria-hidden="true"><use href="#bug"/></svg></button></p>
+<div class="fa">
+<article class="fc glow tilt">
+<div class="fh"><h3>AI agents and chatbots</h3><p>Grey-box testing that follows a reply from the chat window to the logs.</p></div>
+<ul class="fl">
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Ambiguous and loosely worded user queries</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Edge cases across multi-turn conversations</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Memory: whether the agent keeps the right context</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>API responses and data flows behind each reply</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Root cause from log files and conversational traces</li>
+</ul>
+<p class="ff">Current work at Pansophic Technologies</p>
+</article>
+<article class="fc glow tilt">
+<div class="fh"><h3>Accessibility to WCAG 2.1</h3><p>Manual and tool-based checks so every user can finish the flow.</p></div>
+<ul class="fl">
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Keyboard navigation through every flow</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Screen reader passes with NVDA, JAWS and VoiceOver</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Scans with axe and WAVE, then manual review</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Failures logged in JIRA against WCAG 2.1</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Issues flagged early in design reviews</li>
+</ul>
+<p class="ff">Part of release testing at HyTech Professionals</p>
+</article>
+<article class="fc glow tilt">
+<div class="fh"><h3>Automation that holds up</h3><p>Suites in two stacks, built for the hard parts of real interfaces.</p></div>
+<ul class="fl">
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Playwright (Python) with PyTest</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Selenium WebDriver (Java) with TestNG and Maven</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Dynamic elements, date pickers, dropdowns and multi-page forms</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Cross-browser checks on Chrome, Firefox and Edge</li>
+<li><svg aria-hidden="true"><use href="#tick"/></svg>Execution in Jenkins CI</li>
+</ul>
+<p class="ff">Used across both roles</p>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.br{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.tkt{--gc:var(--red);border:1px solid var(--rule);border-radius:16px;overflow:hidden;background-color:var(--bg);transition:border-color .25s,box-shadow .25s}
+.tkt:hover,.tkt.act{border-color:var(--red);box-shadow:0 22px 40px -28px color-mix(in srgb,var(--red) 70%,transparent)}
+.th{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:var(--panel);border-bottom:1px solid var(--rule);font-weight:700}
+.tid{display:flex;align-items:center;gap:8px}
+.tid svg{width:18px;height:18px;color:var(--red);transition:transform .3s}
+.tkt:hover .tid svg,.tkt.act .tid svg{transform:rotate(-20deg) scale(1.2)}
+.stt{font-size:13px;padding:3px 10px;border-radius:6px;background:#0a5cff;color:#fff}
+.tb{padding:20px 20px 24px}
+.tb h3{font-size:clamp(20px,2vw,24px);line-height:1.2;margin-bottom:18px}
+.tf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;margin:0 0 6px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.tf div{padding:6px 8px;margin:0 -8px;border-radius:8px;transition:background .2s}
+.tf div:hover{background:var(--panel)}
+.tf dt{font-size:13px;color:var(--mute)}
+.tf dd{margin:0;font-weight:600;font-size:15px}
+.sev{color:var(--red)}
+.tb h4{margin:18px 0 4px;font-size:16px;letter-spacing:-.01em}
+.tb p,.tb ol,.tb ul{margin:0;font-size:15px}
+.tb ol,.tb ul{padding-left:20px}
+.tb ol li::marker{color:var(--red);font-weight:700}
+.tb code{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.why h3{font-size:20px;margin-bottom:12px}
+.why ul{margin:0 0 28px;padding-left:18px}
+.why li{margin-bottom:10px;transition:transform .2s}
+.why li:hover{transform:translateX(4px)}
+.why li::marker{color:var(--red)}
+.life{list-style:none;margin:0;padding:0}
+.life li{position:relative;padding:0 0 18px 36px;font-weight:700;cursor:default}
+.life li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:5px solid var(--ink);z-index:1;transition:background .2s,transform .25s cubic-bezier(.3,1.6,.5,1)}
+.life li::after{content:"";position:absolute;left:7px;top:14px;bottom:-4px;width:6px;background:var(--red)}
+.life li:last-child::after{display:none}
+.life li.on::before,.life li:hover::before{background:var(--red)}
+.life li:hover::before{transform:scale(1.25)}
+.life small{display:block;font-weight:400;color:var(--mute);font-size:14px}
+@media(max-width:860px){.br{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.tf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stop" id="bug-report" style="--c:var(--red)">
+<div class="wrap">
+<h2 class="sh">A bug report developers can fix on the first read</h2>
+<p class="lede">An example ticket, written against a public practice site.</p>
+<div class="br">
+<article class="tkt glow" aria-label="Example bug ticket">
+<div class="th"><span class="tid"><svg aria-hidden="true"><use href="#bug"/></svg>QA-1042</span><span class="stt">New</span></div>
+<div class="tb">
+<h3>Products page shows the same image for every item when signed in as problem_user</h3>
+<dl class="tf">
+<div><dt>Severity</dt><dd class="sev">Major</dd></div>
+<div><dt>Priority</dt><dd>P2, fix this sprint</dd></div>
+<div><dt>Reproducible</dt><dd>Always, 5 of 5 tries</dd></div>
+<div><dt>Environment</dt><dd>Chrome (latest), Windows 11</dd></div>
+<div><dt>Component</dt><dd>Inventory, product images</dd></div>
+<div><dt>Found during</dt><dd>Exploratory testing</dd></div>
+</dl>
+<h4>Preconditions</h4>
+<p>Site <code>https://www.saucedemo.com</code>, account <code>problem_user</code> with the public demo password shown on the login page.</p>
+<h4>Steps to reproduce</h4>
+<ol><li>Open the site and sign in as problem_user.</li><li>Stay on the Products page.</li><li>Compare the image on each of the six product cards.</li></ol>
+<h4>Expected result</h4>
+<p>Each product shows its own image, as it does for standard_user.</p>
+<h4>Actual result</h4>
+<p>All six products show the same image, so shoppers can't tell items apart by picture.</p>
+<h4>Evidence</h4>
+<ul><li>products_problem_user.png</li><li>products_standard_user.png, for comparison</li><li>network.har with the image requests</li></ul>
+<h4>Notes</h4>
+<p>Not seen with standard_user, which points to how images are mapped for this account type rather than to the images themselves.</p>
+</div>
+</article>
+<div class="why">
+<h3>What makes it useful</h3>
+<ul>
+<li>One problem per ticket, with a title that says where, what and for whom.</li>
+<li>Steps anyone on the team can follow without asking me.</li>
+<li>Expected and actual side by side, backed by a comparison screenshot.</li>
+<li>Severity (impact on users) kept separate from priority (how soon to fix).</li>
+<li>Scope narrowed first: a second account rules out a broken image file.</li>
+</ul>
+<h3>Where it goes next</h3>
+<ol class="life">
+<li class="on">New<small>Reported with evidence</small></li>
+<li>Assigned<small>Triaged with severity and priority</small></li>
+<li>Fixed<small>Developer ships the change</small></li>
+<li>Retest<small>I verify the fix and the areas around it</small></li>
+<li>Closed<small>Or reopened if the retest fails</small></li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.last{isolation:isolate;background-color:var(--band);background-image:repeating-linear-gradient(45deg,rgb(255 255 255/.05) 0 2px,transparent 2px 30px);color:#fff;overflow:hidden}
+.last::before{bottom:auto;height:calc(clamp(48px,7vw,96px) + 18px)}
+.last::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(520px circle at var(--mx,80%) var(--my,20%),rgb(255 255 255/.16),transparent 70%);opacity:0;transition:opacity .4s}
+.last:hover::after,.last.lit::after{opacity:1}
+.last .sh::before{background:var(--band);border-color:#fff}
+.last .sh.passed::before{background:var(--green)}
+.last :focus-visible{outline-color:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.ctl{font-size:clamp(17px,1.5vw,20px);margin:0 0 22px;max-width:44ch}
+.cl{margin:0}
+.cl div{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:center;padding:10px 8px;margin:0 -8px;border-top:1px solid rgb(255 255 255/.3);border-radius:4px;transition:background .2s,padding .2s}
+.cl div:hover{background:rgb(255 255 255/.1);padding-left:16px}
+.cl dt{width:6.5em;font-size:14px;opacity:.85}
+.cl dd{margin:0;font-weight:700;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;overflow-wrap:anywhere}
+.cl a{color:#fff;text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-thickness .2s}
+.cl a:hover{text-decoration-thickness:3px}
+.cp{min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid #fff;background:transparent;color:#fff;font-weight:600;font-size:14px;cursor:pointer;transition:background .2s,color .2s}
+.cp:hover{background:#fff;color:#0a5cff}
+.hf{background:var(--bg);color:var(--ink);border-radius:18px;padding:clamp(18px,3vw,28px);display:grid;gap:14px;box-shadow:0 30px 60px -30px rgb(0 0 0/.5);transition:transform .3s}
+.hf:hover{transform:translateY(-3px)}
+.hf :focus-visible{outline-color:var(--blue)}
+.hf h3{font-size:23px}
+.fr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fd label{display:block;font-weight:600;font-size:15px;margin-bottom:5px}
+.fd input,.fd select,.fd textarea{width:100%;min-height:48px;padding:10px 12px;font-size:16px;border:1.5px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:10px;background:var(--bg);transition:border-color .2s,box-shadow .2s}
+.fd input:hover,.fd select:hover,.fd textarea:hover{border-color:color-mix(in srgb,var(--ink) 55%,transparent)}
+.fd input:focus,.fd select:focus,.fd textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 22%,transparent)}
+.fd textarea{min-height:110px;resize:vertical}
+.jd{margin-top:8px;border:1.5px dashed color-mix(in srgb,var(--ink) 30%,transparent);border-radius:12px;transition:border-color .2s,background .2s}
+.jd:hover,.jd.over,.jd:focus-within{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg))}
+.jd.over{border-style:solid}
+.fd label.jdb{display:flex;align-items:center;gap:12px;margin:0;padding:12px 14px;min-height:60px;font-weight:400;cursor:pointer}
+.jdb svg{flex:none;width:30px;height:30px;color:var(--blue);transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.jd:hover .jdb svg,.jd.over .jdb svg{transform:translateY(-3px)}
+.jdb b{display:block;font-size:15px}
+.jdb small{display:block;font-size:13px;color:var(--mute);line-height:1.4}
+.jdl{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;padding:10px 14px 12px;border-top:1px dashed var(--rule)}
+.jdn{flex:1 1 160px;font-weight:700;font-size:14px;overflow-wrap:anywhere}
+.jdx{min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--rule);background:var(--bg);font-weight:600;font-size:14px;cursor:pointer;transition:border-color .2s,color .2s}
+.jdx:hover{border-color:var(--red);color:var(--red)}
+.jds{flex-basis:100%;font-size:13px;color:var(--mute)}
+.jds.ok{color:var(--ok)}
+.jds.warn{color:var(--ink);font-weight:600}
+.jdr{margin-top:6px!important;font-weight:700;color:var(--red)}
+.fd [aria-invalid=true]{border-color:var(--red)}
+.err{color:var(--red);font-size:14px;margin:4px 0 0}
+.err:empty{display:none}
+.hd{border-top:1px solid var(--rule);padding-top:14px;animation:rise .4s cubic-bezier(.2,.7,.2,1)}
+.hd p{margin:0}
+.hd pre{white-space:pre-wrap;background:var(--panel);padding:12px;border-radius:10px;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:10px 0 12px;overflow-wrap:anywhere}
+.hd .cta{margin-top:0}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.fr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="stop last spot" id="contact" style="--c:#fff">
+<div class="wrap">
+<h2 class="sh">Hiring a QA automation engineer? Let's talk.</h2>
+<div class="ct">
+<div>
+<p class="ctl">Tell me about the product, the team and the role, and I'll tell you how I'd start testing it.</p>
+<dl class="cl">
+<div><dt>Email</dt><dd><a href="mailto:officialmanav2609@gmail.com">officialmanav2609@gmail.com</a><button class="cp" type="button" data-copy="officialmanav2609@gmail.com">Copy</button></dd></div>
+<div><dt>Phone</dt><dd><a href="tel:+918295042240">+91 82950 42240</a><button class="cp" type="button" data-copy="+91 82950 42240">Copy</button></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/manavm26">linkedin.com/in/manavm26</a></dd></div>
+<div><dt>Location</dt><dd>Mohali, India, open to relocate</dd></div>
+<div><dt>Availability</dt><dd>30-day notice. India, remote or abroad.</dd></div>
+</dl>
+</div>
+<form class="hf" id="hf" novalidate>
+<h3>Send a hiring request</h3>
+<div class="fr">
+<div class="fd"><label for="hn">Your name *</label><input id="hn" autocomplete="name"><p class="err" id="hn-e"></p></div>
+<div class="fd"><label for="hc">Company</label><input id="hc" autocomplete="organization"></div>
+</div>
+<div class="fr">
+<div class="fd"><label for="he">Work email *</label><input id="he" type="email" autocomplete="email"><p class="err" id="he-e"></p></div>
+<div class="fd"><label for="hr">Role</label><select id="hr"><option>QA Automation Engineer</option><option>SDET</option><option>Software Test Engineer</option><option>Accessibility tester</option><option>Contract or freelance</option></select></div>
+</div>
+<div class="fd"><label for="hm">About the role *</label><textarea id="hm" placeholder="Product, team size, tech stack, location and timeline, or upload the JD below"></textarea>
+<div class="jd" id="jdz">
+<input type="file" id="jdf" class="vh">
+<label for="jdf" class="jdb"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M7 3h10l6 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M17 3v6h6M14 21v-8m-3.5 3.5L14 13l3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Upload the job description</b><small>Any format: PDF, Word, ODT, RTF, TXT, Markdown, HTML or an image. Or drop the file here.</small></span></label>
+<div class="jdl" id="jdl" hidden><span class="jdn" id="jdn"></span><button class="jdx" id="jdx" type="button">Remove</button><span class="jds" id="jds" aria-live="polite"></span></div>
+</div>
+<p class="err" id="hm-e"></p></div>
+<div><button class="btn" type="submit">Create email draft</button></div>
+<div class="hd" id="hd" hidden>
+<p><b>Draft ready.</b> Open it in your email app, or copy it and send it to officialmanav2609@gmail.com.</p>
+<p class="jdr" id="jdr" hidden></p>
+<pre id="hdt"></pre>
+<div class="cta"><a class="btn" id="hml" href="mailto:officialmanav2609@gmail.com">Open in email app</a><button class="btn ghost" type="button" id="hcp">Copy message</button></div>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<style>
+.ft{background:#0e1116;color:#e9edf2;padding:26px var(--gut);border-top:1px solid #262d37}
+.fin{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;justify-content:space-between;font-size:15px}
+.fin p{margin:0;display:flex;align-items:center;flex-wrap:wrap}
+.ft a{color:#fff;font-weight:700;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px;transition:color .2s}
+.ft a:hover{color:#ffb400}
+.ft .bug{color:#9da7b5}
+.rp{min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid #5b6573;background:transparent;color:#fff;font-weight:700;cursor:pointer;transition:border-color .2s,color .2s}
+.rp:hover{border-color:#ffb400;color:#ffb400}
+.fx{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,12px);z-index:50;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;font-size:15px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.dn{border:0;border-radius:20px;padding:28px;width:min(440px,calc(100% - 32px));background:var(--bg);color:var(--ink)}
+.dn[open]{animation:rise .4s cubic-bezier(.2,.7,.2,1)}
+.dn::backdrop{background:rgb(8 10 14/.55);backdrop-filter:blur(3px)}
+.dn svg{width:52px;height:52px;color:var(--green)}
+.dn h3{font-size:30px;margin:12px 0 8px}
+.dn p{margin:0}
+</style>
+<footer class="ft">
+<div class="fin">
+<p><b>Manav Mehta</b>&nbsp;is a QA automation engineer in Mohali, India. Last updated December 2026.</p>
+<p>This page hides five bugs on purpose. If you find a real one, please report it.<button class="bug" type="button" aria-label="Hidden bug" data-note="Severity: trivial. Even footers get bugs." style="--r:200deg"><svg aria-hidden="true"><use href="#bug"/></svg></button></p>
+<div class="fx"><button class="rp" id="replay" type="button">Replay the intro</button><a href="#top">Back to top</a></div>
+</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog class="dn" id="done" aria-labelledby="dnh">
+<svg aria-hidden="true"><use href="#tick"/></svg>
+<h3 id="dnh">5 of 5 bugs found</h3>
+<p>That eye for detail is what I bring to every release. Want me testing yours?</p>
+<div class="cta"><a class="btn" href="#contact" id="dgo">Contact Manav</a><button class="btn ghost" type="button" id="dx">Close</button></div>
+</dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const canHover=matchMedia('(hover: hover)').matches;
+
+/* toast */
+const toastEl=$('#toast');let tt=0;
+const toast=m=>{toastEl.textContent=m;toastEl.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove('show'),3400)};
+
+/* hero background trains */
+const hbg=$('#hbg');
+if(reduce&&hbg&&hbg.pauseAnimations){try{hbg.pauseAnimations()}catch(e){}}
+
+/* count-up figures */
+const countUp=()=>{if(!reduce)$$('.facts dd').forEach(dd=>{
+  const orig=dd.textContent,t0=performance.now(),dur=1400,dec=m=>(m.split('.')[1]||'').length;
+  const step=t=>{const f=Math.min(1,Math.max(0,(t-t0)/dur)),e=1-Math.pow(1-f,3);dd.textContent=orig.replace(/\d+(?:\.\d+)?/g,m=>(parseFloat(m)*e).toFixed(dec(m)));if(f<1)requestAnimationFrame(step);else dd.textContent=orig};
+  requestAnimationFrame(step);
+})};
+
+/* route map */
+const NS='http://www.w3.org/2000/svg';
+const NAMES=['Requirements review','Test plan','Test design','Exploratory testing','API tests','UI automation','Accessibility','Regression','Release'];
+const STAGES=['Requirement and design reviews with developers and product, flagging testability early.','Test plans and suites shaped around real customer usage.','Test cases and test data for functional, smoke and sanity coverage.','Edge cases, ambiguous inputs and AI agent behaviour, traced through the logs.','Postman and REST Assured, with JSON response validation.','Playwright (Python) with PyTest, and Selenium (Java) with TestNG.','WCAG 2.1 checks with NVDA, JAWS, VoiceOver, axe and WAVE.','Automated regression suites executed in Jenkins.','Smoke and cross-browser checks on Chrome, Firefox and Edge.'];
+const fig=$('#route'),rs=$('#rs');
+const svg=document.createElementNS(NS,'svg');
+svg.setAttribute('role','group');
+svg.setAttribute('aria-label','Test route with nine stations from requirements review to release, and a red defect loop from exploratory testing back to regression');
+fig.appendChild(svg);
+const tip=document.createElement('div');tip.className='tip';tip.setAttribute('role','tooltip');fig.appendChild(tip);
+let geo=null,prog=reduce?1:0,raf=0;
+const cumOf=p=>{const c=[0];for(let i=1;i<p.length;i++)c.push(c[i-1]+Math.hypot(p[i].x-p[i-1].x,p[i].y-p[i-1].y));return c};
+const at=(p,c,L)=>{for(let i=1;i<p.length;i++){if(L<=c[i]||i===p.length-1){const s=(c[i]-c[i-1])||1,f=Math.max(0,Math.min(1,(L-c[i-1])/s));return{x:p[i-1].x+(p[i].x-p[i-1].x)*f,y:p[i-1].y+(p[i].y-p[i-1].y)*f}}}return p[0]};
+const pd=p=>'M'+p.map(q=>q.x.toFixed(1)+' '+q.y.toFixed(1)).join(' L');
+function layout(W){
+  const st=[],nar=W<640,m=nar?16:24,mr=nar?44:84,sp=(W-m-mr)/8,a=nar?128:118,d=Math.min(64,sp*.55),e=Math.min(56,sp*.5),b=a+d,c=b+e;
+  for(let i=0;i<9;i++)st.push({x:m+i*sp,y:i<3?a:b});
+  const xb=st[2].x+(sp-d)/2;
+  const main=[st[0],st[1],st[2],{x:xb,y:a},{x:xb+d,y:b},...st.slice(3)];
+  const L=st[3].x+e,R=st[7].x-e;
+  const loop=[st[3],{x:L,y:c},{x:R,y:c},st[7]];
+  const ls=[.25,.75].map((f,i)=>({x:L+(R-L)*f,y:c,t:nar?'':['Bug logged','Fix retested'][i],L:e*Math.SQRT2+(R-L)*f}));
+  const mc=cumOf(main),lc=cumOf(loop);
+  st.forEach(p=>{p.L=mc[main.indexOf(p)]});
+  return{W,H:c+(nar?46:52),nar,sp,st,main,loop,ls,mc,lc,lx:(L+R)/2,ly:c};
+}
+function draw(){
+  const W=Math.round(fig.clientWidth);
+  if(!W||(geo&&geo.W===W))return;
+  const g=geo=layout(W);
+  fig.style.height=g.H+'px';
+  tip.classList.remove('show');
+  svg.classList.toggle('nar',g.nar);
+  const rs1=g.nar?8:10,rs2=g.nar?11:13,hr=Math.min(22,g.sp/2+2),rot=g.nar?-55:-40;
+  let h=`<path class="lp" d="${pd(g.loop)}"/><path class="mp" d="${pd(g.main)}"/>`;
+  g.ls.forEach(p=>{h+=`<circle class="ls" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${g.nar?6:7}"/>`;if(p.t)h+=`<text class="lt" x="${p.x.toFixed(1)}" y="${p.y+30}" text-anchor="middle">${p.t}</text>`});
+  if(g.nar)h+=`<text class="lt" x="${g.lx.toFixed(1)}" y="${(g.ly+28).toFixed(1)}" text-anchor="middle">Bug logged, fixed, retested</text>`;
+  g.st.forEach((p,i)=>{
+    const x=p.x.toFixed(1),y=p.y.toFixed(1);
+    h+=`<g class="stn" data-i="${i}" tabindex="0" role="img" aria-label="${NAMES[i]}. ${STAGES[i]}"><circle class="h" cx="${x}" cy="${y}" r="${hr.toFixed(1)}"/><g class="v"><circle class="c" cx="${x}" cy="${y}" r="${i===8?rs2:rs1}"/><path class="t" d="M${(p.x-4.5).toFixed(1)} ${(p.y+.5).toFixed(1)}l3 3.2 6 -6.6"/></g>`;
+    h+=`<text transform="translate(${(p.x+(g.nar?4:6)).toFixed(1)} ${(p.y-(g.nar?13:18)).toFixed(1)}) rotate(${rot})">${NAMES[i]}</text>`;
+    h+='</g>';
+  });
+  h+=`<circle class="rd" id="rd" r="${g.nar?6:7}"/><circle class="tk" id="tk" r="${g.nar?7:9}"/>`;
+  svg.innerHTML=h;
+  paint();
+}
+function paint(){
+  if(!geo)return;
+  const g=geo,total=g.mc[g.mc.length-1],Lt=prog*total,stn=svg.querySelectorAll('.stn');
+  let n=0;
+  g.st.forEach((p,i)=>{const on=p.L<=Lt+.5;stn[i].classList.toggle('on',on);if(on)n=i+1});
+  const tk=svg.querySelector('#tk'),rd=svg.querySelector('#rd'),t=at(g.main,g.mc,Lt);
+  tk.setAttribute('cx',t.x.toFixed(1));tk.setAttribute('cy',t.y.toFixed(1));
+  tk.style.display=prog>=1?'none':'';
+  const L3=g.st[3].L,L7=g.st[7].L,lt=g.lc[g.lc.length-1];
+  const rf=Lt<=L3?0:Lt>=L7?lt:(Lt-L3)/(L7-L3)*lt,red=Lt>L3&&Lt<L7;
+  if(red){const q=at(g.loop,g.lc,rf);rd.setAttribute('cx',q.x.toFixed(1));rd.setAttribute('cy',q.y.toFixed(1));rd.style.display=''}else rd.style.display='none';
+  svg.querySelectorAll('.ls').forEach((c,i)=>c.classList.toggle('on',g.ls[i].L<=rf+.5));
+  let msg;
+  if(prog>=1)msg='All 9 stages passed. One bug from exploratory testing was logged, fixed and retested. Release approved.';
+  else{
+    msg=n?`Stage ${n} of 9 passed: ${NAMES[n-1]}.`:'Starting the run.';
+    if(red)msg+=rf<g.ls[0].L?' Exploratory testing found a bug.':rf<g.ls[1].L?' Bug logged, fix in progress.':' Fix retested, rejoining regression.';
+  }
+  if(rs.textContent!==msg)rs.textContent=msg;
+}
+function run(){
+  cancelAnimationFrame(raf);
+  if(reduce){prog=1;paint();return}
+  const dur=8000;let t0=null;prog=0;paint();
+  const step=ts=>{if(t0===null)t0=ts;prog=Math.min(1,(ts-t0)/dur);paint();if(prog<1)raf=requestAnimationFrame(step)};
+  raf=requestAnimationFrame(step);
+}
+const showTip=el=>{
+  if(!geo)return;
+  const i=+el.dataset.i,p=geo.st[i];
+  tip.textContent='';
+  const b=document.createElement('b');b.textContent=NAMES[i];
+  tip.append(b,document.createTextNode(STAGES[i]));
+  tip.style.left=Math.max(128,Math.min(geo.W-128,p.x))+'px';
+  tip.style.top=(p.y-16)+'px';
+  tip.classList.add('show');
+};
+svg.addEventListener('pointerover',e=>{const g=e.target.closest('.stn');if(g)showTip(g)});
+svg.addEventListener('pointerout',e=>{const g=e.target.closest('.stn');if(g&&!g.contains(e.relatedTarget))tip.classList.remove('show')});
+svg.addEventListener('focusin',e=>{const g=e.target.closest('.stn');if(g)showTip(g)});
+svg.addEventListener('focusout',()=>tip.classList.remove('show'));
+const routeObs=new ResizeObserver(draw);
+routeObs.observe(fig);
+$('#rr').addEventListener('click',run);
+
+/* cursor and touch glow, tilt and spotlights */
+const fx=e=>{
+  const t=e.target;if(!t||!t.closest)return;
+  const c=t.closest('.glow');
+  if(c){
+    const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+    c.style.setProperty('--x',x.toFixed(0)+'px');c.style.setProperty('--y',y.toFixed(0)+'px');
+    if(!reduce&&c.classList.contains('tilt')){const px=x/r.width-.5,py=y/r.height-.5;c.style.transform=`perspective(900px) rotateX(${(-py*6).toFixed(2)}deg) rotateY(${(px*7).toFixed(2)}deg) translateY(-4px)`}
+  }
+  const s=t.closest('.spot');
+  if(s){
+    const r=s.getBoundingClientRect();s.style.setProperty('--mx',(e.clientX-r.left).toFixed(0)+'px');s.style.setProperty('--my',(e.clientY-r.top).toFixed(0)+'px');
+    if(e.pointerType!=='mouse'){s.classList.add('lit');clearTimeout(s._lt);s._lt=setTimeout(()=>s.classList.remove('lit'),1600)}
+  }
+};
+document.addEventListener('pointermove',fx,{passive:true});
+document.addEventListener('pointerdown',fx,{passive:true});
+$$('.tilt').forEach(c=>{
+  const flat=()=>{c.style.transform=''};
+  c.addEventListener('pointerleave',flat);c.addEventListener('pointercancel',flat);
+  c.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')setTimeout(flat,250)});
+});
+/* on touch screens, cards light up as they cross the middle of the screen */
+if(!canHover&&'IntersectionObserver' in window){
+  const actObs=new IntersectionObserver(es=>es.forEach(en=>en.target.classList.toggle('act',en.isIntersecting)),{rootMargin:'-42% 0px -42% 0px'});
+  $$('.sp,.fc,.tkt,.qf,.certs,.role,.how li,.facts div').forEach(el=>actObs.observe(el));
+}
+$$('.bug svg').forEach(s=>{s.style.animationDelay=(-Math.random()*7).toFixed(2)+'s'});
+
+/* train on the spine, stations, scrollspy, progress */
+const mainEl=$('main'),train=$('#train'),heads=$$('.sh'),secs=$$('.stop'),navLinks=$$('.links a'),topBar=$('.top'),wrap1=$('.wrap');
+let tq=0,lastAct=-2;const linkRow=$('.links');
+function track(){
+  tq=0;
+  const mr=mainEl.getBoundingClientRect(),wr=wrap1.getBoundingClientRect();
+  const g=parseFloat(getComputedStyle(wrap1).paddingLeft)||72;
+  const x=wr.left-mr.left+g/2;
+  const ys=heads.map(h=>h.getBoundingClientRect().top-mr.top+parseFloat(getComputedStyle(h).fontSize)*.5);
+  const target=innerHeight*.5-mr.top;
+  const y=Math.max(ys[0],Math.min(ys[ys.length-1],target));
+  train.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;
+  heads.forEach((h,i)=>h.classList.toggle('passed',ys[i]<=y+1));
+  let act=-1;
+  secs.forEach((s,i)=>{if(s.getBoundingClientRect().top-mr.top<=target)act=i});
+  navLinks.forEach((a,i)=>a.classList.toggle('on',i===act));
+  if(act!==lastAct){
+    lastAct=act;const a=navLinks[act];
+    if(a&&linkRow.scrollWidth>linkRow.clientWidth+2){const ar=a.getBoundingClientRect(),ur=linkRow.getBoundingClientRect();linkRow.scrollTo({left:linkRow.scrollLeft+ar.left-ur.left-ur.width/2+ar.width/2,behavior:reduce?'auto':'smooth'})}
+  }
+  const max=document.documentElement.scrollHeight-innerHeight;
+  topBar.style.setProperty('--p',max>0?Math.min(1,scrollY/max).toFixed(4):'0');
+  topBar.classList.toggle('scrolled',scrollY>8);
+}
+const qTrack=()=>{if(!tq)tq=requestAnimationFrame(track)};
+addEventListener('scroll',qTrack,{passive:true});
+addEventListener('resize',qTrack);
+const bodyObs=new ResizeObserver(qTrack);
+bodyObs.observe(document.body);
+track();
+
+/* bug hunt */
+let found=0;const bcn=$('#bcn'),bc=$('#bc'),dlg=$('#done');
+const closeDlg=()=>{try{dlg.close()}catch(e){dlg.removeAttribute('open')}};
+const burst=el=>{
+  if(reduce)return;
+  const r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,cols=['var(--green)','var(--amber)','var(--blue)','var(--red)'];
+  for(let i=0;i<12;i++){
+    const p=document.createElement('i'),a=i/12*Math.PI*2,d=26+Math.random()*24;
+    p.className='pt';p.style.left=cx+'px';p.style.top=cy+'px';p.style.background=cols[i%4];
+    p.style.setProperty('--dx',(Math.cos(a)*d).toFixed(1)+'px');p.style.setProperty('--dy',(Math.sin(a)*d).toFixed(1)+'px');
+    document.body.appendChild(p);setTimeout(()=>p.remove(),700);
+  }
+};
+$$('.bug').forEach(b=>b.addEventListener('click',()=>{
+  if(b.classList.contains('got'))return;
+  burst(b);
+  b.classList.add('got');
+  b.innerHTML='<svg aria-hidden="true"><use href="#tick"/></svg>';
+  b.setAttribute('aria-label','Bug logged');
+  found++;bcn.textContent=found;
+  bc.classList.remove('bump');void bc.offsetWidth;bc.classList.add('bump');
+  toast(`Bug ${found} of 5 logged. ${b.dataset.note}`);
+  if(found===5)setTimeout(()=>{try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}},900);
+}));
+$('#dx').addEventListener('click',closeDlg);
+$('#dgo').addEventListener('click',closeDlg);
+
+/* skill check */
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9+#]/g,'');
+const chips=$$('.sk');
+chips.forEach(e=>{e.dataset.k=norm(e.textContent)});
+$('#skn').textContent=`${chips.length} skills`;
+const so=$('#so'),sc=$('#sc'),sv=$('#sv'),sq=$('#sq');
+function check(q,quiet){
+  q=q.trim();const n=norm(q);
+  chips.forEach(e=>e.classList.remove('hit'));
+  sc.textContent=`expect(manav.skills).toContain(${JSON.stringify(q)})`;
+  let cls='out';
+  if(!n){sv.textContent='Type a tool or technique first, for example PyTest.'}
+  else{
+    const hits=chips.filter(e=>{const k=e.dataset.k;return k.includes(n)||(k.length>2&&n.includes(k))});
+    if(!hits.length){cls='out fail';sv.textContent=`Failed. ${q} isn't in my stack yet. Ask me how I'd ramp up on it.`}
+    else{
+      hits.sort((a,b)=>(b.dataset.k===n)-(a.dataset.k===n));
+      hits.forEach(e=>e.classList.add('hit'));
+      const h=hits[0],cat=h.closest('.sp').querySelector('h3').textContent;
+      cls='out pass';
+      sv.textContent=`Passed. ${h.textContent} is under ${cat}.`+(hits.length>1?` ${hits.length-1} more highlighted below.`:'');
+    }
+  }
+  so.className=cls;
+  if(!quiet&&!reduce){void so.offsetWidth;so.classList.add('flash')}
+}
+$('#sf').addEventListener('submit',e=>{e.preventDefault();check(sq.value)});
+$$('.pre button').forEach(b=>b.addEventListener('click',()=>{sq.value=b.dataset.q;check(b.dataset.q)}));
+sq.value='Playwright';check('Playwright',true);
+
+/* copy */
+const copy=async(text,label)=>{try{await navigator.clipboard.writeText(text);toast(`Copied ${label}.`)}catch(e){toast('Copying is blocked here. Select the text and copy it instead.')}};
+$$('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,b.dataset.copy)));
+
+/* hiring request */
+const hf=$('#hf'),val=id=>$('#'+id).value.trim();
+
+/* job description upload: read the text in the visitor's browser */
+const jd={name:'',added:''},jdf=$('#jdf'),jdz=$('#jdz'),jdl=$('#jdl'),jdn=$('#jdn'),jds=$('#jds'),hm=$('#hm');
+const libs={};
+const loadScript=src=>libs[src]||(libs[src]=new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=()=>{delete libs[src];rej(new Error('load'))};document.head.appendChild(s)}));
+const PDFJS='https://cdn.jsdelivr.net/npm/pdfjs-dist@2.16.105/build/',ZIPJS='https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js';
+const decode=s=>{const t=document.createElement('textarea');t.innerHTML=s;return t.value};
+const xmlText=(xml,para,tab,br)=>decode(xml.replace(para,'\n').replace(tab,'\t').replace(br,'\n').replace(/<[^>]+>/g,''));
+const rtfText=s=>{
+  let out='',i=0;
+  while(i<s.length){
+    const m=s.slice(i,i+14).match(/^\{\\(\*|fonttbl|colortbl|stylesheet|info|pict|header|footer)/);
+    if(m){let d=0;do{if(s[i]==='\\'){i+=2;continue}if(s[i]==='{')d++;else if(s[i]==='}')d--;i++}while(d>0&&i<s.length);continue}
+    out+=s[i++];
+  }
+  return out.replace(/\\(par|line)d?\b ?/g,'\n').replace(/\\tab ?/g,'\t').replace(/\\'[0-9a-f]{2}/gi,'').replace(/\\[a-z]+-?\d* ?/gi,'').replace(/[{}]/g,'');
+};
+async function zipText(f,path,para,tab,br){
+  await loadScript(ZIPJS);
+  const z=await window.JSZip.loadAsync(f),x=z.file(path);
+  return x?xmlText(await x.async('string'),para,tab,br):'';
+}
+async function pdfText(f){
+  await loadScript(PDFJS+'pdf.worker.min.js');await loadScript(PDFJS+'pdf.min.js');
+  const pdf=await window.pdfjsLib.getDocument({data:new Uint8Array(await f.arrayBuffer())}).promise;
+  let out='';
+  for(let i=1;i<=Math.min(pdf.numPages,20);i++){const c=await(await pdf.getPage(i)).getTextContent();out+=c.items.map(t=>t.str+(t.hasEOL?'\n':' ')).join('')+'\n'}
+  return out;
+}
+async function jdText(f){
+  const ext=(f.name.split('.').pop()||'').toLowerCase(),type=f.type||'';
+  if(['txt','text','md','markdown','csv','log'].includes(ext)||type==='text/plain'||type==='text/markdown')return f.text();
+  if(['html','htm'].includes(ext)||type==='text/html')return new DOMParser().parseFromString((await f.text()).replace(/<(br|\/p|\/h[1-6]|\/li|\/div|\/tr)\b[^>]*>/gi,m=>m+'\n'),'text/html').body.textContent||'';
+  if(ext==='rtf'||type.includes('rtf'))return rtfText(await f.text());
+  if(ext==='pdf'||type==='application/pdf')return pdfText(f);
+  if(['docx','docm','dotx'].includes(ext))return zipText(f,'word/document.xml',/<\/w:p>/g,/<w:tab\/>/g,/<w:br\/>/g);
+  if(['odt','ott'].includes(ext))return zipText(f,'content.xml',/<\/text:(p|h)>/g,/<text:tab\/>/g,/<text:line-break\/>/g);
+  return '';
+}
+const tidy=s=>s.replace(/\r/g,'').replace(/^[ \t]+/gm,'').replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').replace(/[ \t]{2,}/g,' ').trim();
+const setStatus=(m,cls)=>{jds.textContent=m;jds.className='jds'+(cls?' '+cls:'')};
+function clearJD(){
+  if(jd.added&&hm.value.includes(jd.added))hm.value=hm.value.replace(jd.added,'').trim();
+  jd.name='';jd.added='';jdf.value='';jdl.hidden=true;setStatus('');
+}
+async function takeJD(f){
+  if(!f)return;
+  clearJD();
+  const kb=f.size/1024,size=kb>1024?(kb/1024).toFixed(1)+' MB':Math.max(1,Math.round(kb))+' KB';
+  jdl.hidden=false;jdn.textContent=`${f.name} (${size})`;
+  if(f.size>20*1024*1024){jdl.hidden=true;toast('That file is over 20 MB. Upload a smaller copy of the job description.');jdf.value='';return}
+  jd.name=f.name;
+  setStatus('Reading the job description…');
+  let text='';
+  try{text=tidy(await jdText(f)||'')}catch(e){text=''}
+  if(jd.name!==f.name)return;
+  if(text.length>30){
+    const clip=text.length>6000?text.slice(0,6000).trim()+'\n[…]':text;
+    jd.added=(hm.value.trim()?'\n\nJob description:\n':'')+clip;
+    hm.value=(hm.value.trim()+jd.added).trim();
+    jd.added=jd.added.trim();
+    setStatus('Text from the JD was added to About the role. Attach this file to your email too.','ok');
+    $('#hm-e').textContent='';hm.removeAttribute('aria-invalid');
+  }else{
+    setStatus("This file's text couldn't be read here, so it isn't copied in. Your draft will mention it; attach the file to your email.",'warn');
+  }
+}
+jdf.addEventListener('change',()=>takeJD(jdf.files&&jdf.files[0]));
+$('#jdx').addEventListener('click',clearJD);
+['dragenter','dragover'].forEach(t=>jdz.addEventListener(t,e=>{e.preventDefault();jdz.classList.add('over')}));
+['dragleave','dragend'].forEach(t=>jdz.addEventListener(t,()=>jdz.classList.remove('over')));
+jdz.addEventListener('drop',e=>{e.preventDefault();jdz.classList.remove('over');const f=e.dataTransfer&&e.dataTransfer.files[0];if(f)takeJD(f)});
+hf.addEventListener('submit',e=>{
+  e.preventDefault();
+  const rules=[['hn','Enter your name.',v=>!!v],['he','Enter a work email, like name@company.com.',v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)],['hm','Add a line about the role, or upload the job description.',v=>!!v||!!jd.name]];
+  let first=null;
+  rules.forEach(([id,msg,ok])=>{
+    const el=$('#'+id),bad=!ok(val(id));
+    $('#'+id+'-e').textContent=bad?msg:'';
+    if(bad){el.setAttribute('aria-invalid','true');first=first||el}else el.removeAttribute('aria-invalid');
+  });
+  if(first){first.focus();$('#hd').hidden=true;return}
+  const co=val('hc'),subj=`Hiring: ${val('hr')} role${co?' at '+co:''}`;
+  const sign=`${val('hn')}${co?', '+co:''}\n${val('he')}`,msg=val('hm')||'Please find the job description attached.';
+  const att=jd.name?`\n\nJob description attached: ${jd.name}`:'';
+  const body=`Hi Manav,\n\n${msg}${att}\n\n${sign}`;
+  const mbody=body.length<=1800?body:`Hi Manav,\n\n${msg.slice(0,1300).trim()}\n\n${jd.name?'[Shortened here. The full job description is in the attached file.]':'[Shortened here. Paste the full message from the portfolio draft.]'}${att}\n\n${sign}`;
+  $('#hdt').textContent=`Subject: ${subj}\n\n${body}`;
+  $('#hml').href=`mailto:officialmanav2609@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(mbody)}`;
+  $('#jdr').hidden=!jd.name;$('#jdr').textContent=jd.name?`Attach ${jd.name} to the email before you send it.`:'';
+  $('#hd').hidden=false;
+  $('#hd').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});
+});
+$('#hcp').addEventListener('click',()=>copy($('#hdt').textContent,'your message'));
+
+/* the bug character, used by the intro and the runaway bug */
+const CR='<svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="21" cy="24.5" rx="10" ry="12.5" fill="rgb(0 0 0 / .13)"/><g stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round" fill="none"><path class="l1" style="transform-origin:14px 16px" d="M14 16 6 11"/><path class="l2" style="transform-origin:13px 21px" d="M13 21H4"/><path class="l1" style="transform-origin:14px 26px" d="M14 26 6 32"/><path class="l2" style="transform-origin:26px 16px" d="M26 16l8-5"/><path class="l1" style="transform-origin:27px 21px" d="M27 21h9"/><path class="l2" style="transform-origin:26px 26px" d="M26 26l8 6"/><path d="M18 7.5 14.5 2.2M22 7.5l3.5-5.3"/></g><circle cx="14.5" cy="2.2" r="1.5" fill="var(--ink)"/><circle cx="25.5" cy="2.2" r="1.5" fill="var(--ink)"/><ellipse cx="20" cy="22" rx="8.6" ry="11" fill="var(--red)"/><path d="M20 12.5v20.5" stroke="var(--ink)" stroke-width="1.2" opacity=".5"/><circle cx="16.4" cy="18.4" r="1.8" fill="var(--ink)"/><circle cx="23.6" cy="18.4" r="1.8" fill="var(--ink)"/><circle cx="16" cy="25.6" r="1.6" fill="var(--ink)"/><circle cx="24" cy="25.6" r="1.6" fill="var(--ink)"/><circle cx="20" cy="9.6" r="4.7" fill="var(--ink)"/><circle cx="18.2" cy="8.7" r="1.15" fill="var(--bg)"/><circle cx="21.8" cy="8.7" r="1.15" fill="var(--bg)"/></svg>';
+const io=$('#io'),iob=$('#iob'),root=document.documentElement;
+if(iob)iob.innerHTML=CR;
+
+/* runaway bug */
+const rb=document.createElement('button');
+rb.type='button';rb.className='rogue';rb.setAttribute('aria-label','Runaway bug. Catch it.');rb.innerHTML=CR;rb.hidden=true;
+document.body.appendChild(rb);
+const fps=Array.from({length:16},()=>{const d=document.createElement('i');d.className='fp';document.body.appendChild(d);return d});
+const R={x:0,y:0,a:0,ta:0,v:0,tv:80,next:0,st:1,alive:false,last:0,fpT:0,fpI:0};
+let px=-999,py=-999,rraf=0;
+document.addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY},{passive:true});
+function spawn(){
+  if(reduce||R.alive)return;
+  const W=innerWidth,H=innerHeight,fromLeft=Math.random()<.5;
+  Object.assign(R,{x:fromLeft?-24:W+24,y:H*(.45+Math.random()*.4),v:0,tv:85,next:0,st:1,alive:true,last:0});
+  R.a=R.ta=fromLeft?-.3:Math.PI+.3;
+  rb.hidden=false;cancelAnimationFrame(rraf);rraf=requestAnimationFrame(roam);
+}
+function roam(t){
+  if(!R.alive)return;
+  const dt=R.last?Math.min(.05,(t-R.last)/1000):0;R.last=t;
+  const W=innerWidth,H=innerHeight,m=70;
+  if(t>R.next){
+    if(Math.random()<.28){R.tv=0;R.next=t+600+Math.random()*1300}
+    else{R.ta=R.a+(Math.random()-.5)*2.4;R.tv=45+Math.random()*55;R.next=t+900+Math.random()*1800}
+  }
+  const inside=R.x>m&&R.x<W-m&&R.y>m+60&&R.y<H-m;
+  if(!inside){R.ta=Math.atan2(H/2-R.y,W/2-R.x);if(R.tv<50)R.tv=75}
+  const dx=R.x-px,dy=R.y-py;
+  if(inside&&Math.hypot(dx,dy)<140){R.ta=Math.atan2(dy,dx);R.tv=R.st>0?270:90;R.st-=dt*.9;R.next=t+350}
+  else R.st=Math.min(1,R.st+dt*.25);
+  const da=Math.atan2(Math.sin(R.ta-R.a),Math.cos(R.ta-R.a));
+  R.a+=da*Math.min(1,dt*(R.tv>150?9:3.5));
+  R.v+=(R.tv-R.v)*Math.min(1,dt*6);
+  R.x=Math.max(-30,Math.min(W+30,R.x+Math.cos(R.a)*R.v*dt));
+  R.y=Math.max(64,Math.min(H+30,R.y+Math.sin(R.a)*R.v*dt));
+  rb.style.transform=`translate(${R.x.toFixed(1)}px,${R.y.toFixed(1)}px) rotate(${(R.a+Math.PI/2).toFixed(3)}rad)`;
+  rb.classList.toggle('walk',R.v>10);
+  if(R.v>10&&t-R.fpT>85){
+    R.fpT=t;const f=fps[R.fpI%fps.length],side=R.fpI++%2?5:-5;
+    f.dataset.t=t;
+    f.style.transform=`translate(${(R.x-Math.cos(R.a)*15-Math.sin(R.a)*side).toFixed(1)}px,${(R.y-Math.sin(R.a)*15+Math.cos(R.a)*side).toFixed(1)}px)`;
+  }
+  fps.forEach(f=>{const age=t-(+f.dataset.t||-1e9);f.style.opacity=age<1500?(.45*(1-age/1500)).toFixed(3):'0'});
+  rraf=requestAnimationFrame(roam);
+}
+const catchBug=()=>{
+  if(!R.alive)return;
+  R.alive=false;cancelAnimationFrame(rraf);burst(rb);rb.hidden=true;
+  fps.forEach(f=>{f.style.opacity='0'});
+  toast('Caught it. The runaway bug is logged as QA-1043 and sent for a fix.');
+  setTimeout(spawn,30000);
+};
+rb.addEventListener('click',catchBug);
+document.addEventListener('pointerdown',e=>{
+  if(!R.alive||e.pointerType==='mouse')return;
+  if(Math.hypot(e.clientX-R.x,e.clientY-R.y)<64)catchBug();else{px=e.clientX;py=e.clientY}
+},{passive:true});
+document.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse'){px=-999;py=-999}},{passive:true});
+
+/* intro */
+let started=false,ioTimer=0,ioKey=null;
+function startPage(afterIntro){
+  if(started)return;started=true;
+  root.classList.remove('io-on');
+  countUp();setTimeout(run,450);
+  if(!reduce)setTimeout(()=>{spawn();toast('One bug slipped past into the page. Catch it if you can.')},afterIntro?1500:6000);
+}
+function endIntro(){
+  if(!io||io.classList.contains('leave')||io.classList.contains('gone'))return;
+  clearTimeout(ioTimer);
+  if(ioKey){removeEventListener('keydown',ioKey);ioKey=null}
+  io.classList.add('leave');root.style.overflow='';
+  try{sessionStorage.setItem('mm-intro','1')}catch(e){}
+  setTimeout(()=>{io.classList.add('gone');io.classList.remove('play','leave')},800);
+  startPage(true);
+}
+function playIntro(){
+  if(!io||reduce)return false;
+  io.classList.remove('gone','leave','play');void io.offsetWidth;io.classList.add('play');
+  root.style.overflow='hidden';
+  clearTimeout(ioTimer);ioTimer=setTimeout(endIntro,5700);
+  setTimeout(()=>{if(io.classList.contains('play')&&!io.classList.contains('leave'))burst(iob)},4230);
+  if(ioKey)removeEventListener('keydown',ioKey);
+  ioKey=e=>{if(e.key!=='Tab')endIntro()};
+  addEventListener('keydown',ioKey);
+  return true;
+}
+if(io)io.addEventListener('click',endIntro);
+if(!(io&&!io.classList.contains('gone')&&playIntro()))startPage(false);
+const rp=$('#replay');
+if(reduce||!io)rp.hidden=true;else rp.addEventListener('click',playIntro);
+}
+</script>
+</body>
+</html>
